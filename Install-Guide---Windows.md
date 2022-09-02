@@ -1,5 +1,5 @@
 ## Downloading the release archive:
-Download the release for Windows from GitHub. Unarchive it and place the ```SubInc``` folder somewhere it won't bother you (aka you probably don't want to leave it on the desktop)
+Download the [release](https://github.com/Andrei7506238/SubInc/releases/latest) for Windows from GitHub. Unarchive it and place the ```SubInc``` folder somewhere it won't bother you (aka you probably don't want to leave it on the desktop). The location ```C:\Program Files (x86)``` might be a good option.
 
 
 ## Create an account at OpenSubtitles.com:
@@ -25,7 +25,7 @@ Open the installer, check **ADD PYTHON [...] TO PATH** and select **Install now*
 **After** you install Python you will need to install this library.
 You have two options:
 1. Double click the conveniently placed ```easy_install_requests.bat``` from the downloaded folder.
-2. Open Command Prompt (Press Win + R at the same time. A small window will appear. Type ```cmd``` and press enter). Enter the command ```pip install requests``` and press again the enter key.
+2. Open Command Prompt (Press Win + R at the same time. A small window will appear. Type ```cmd``` and press enter). Enter the command ```py -m pip install requests``` and press again the enter key.
 
 **Note for geeks**: At this step you can create a virtual environment and install ```requests``` there. This would be the recomended option but I won't do that here. 
 
@@ -43,8 +43,9 @@ Replace:
 
 #### 2. Edit settings.json:
 Open ```settings.json``` with notepad or any other editor.
-Replace ```your_language_codes_here``` with the language code of your prefered subtitle language. Not sure what is the code for your language? You can check it [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) - see second column. Example: for English replace the placeholder text with "en", for Romanian replace it with "ro". You can separate the languages with comma. For example "ro,en" will match both RO and EN subtitles.
-If you want to keep only the subtitled movie after the embedding you can replace "false" with "true". The "false" option will keep both files.
+Replace ```your_language_codes_here``` with the language code of your prefered subtitle language. Not sure what is the code for your language? You can check it [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) - see second column.
+Example: for English replace the placeholder text with "en", for Romanian replace it with "ro". You can separate the languages with comma. For example "ro,en" will match both RO and EN subtitles.
+You can find more info on the ```settings.json``` in the dedicated wiki page for config, and I would recomend to check it out!
 
 ## Done
 You can now use this program. Not sure how? Check [this tutorial]().  
