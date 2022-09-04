@@ -1,10 +1,8 @@
 ## How to install?
 - Install on [Windows](https://github.com/Andrei7506238/SubInc/wiki/Install-Guide---Windows)  
-- Install on [Linux]()
 
 ## How to use?
-- Use on [Windows]()
-- Use on [Linux]()
+- Use on [Windows](https://github.com/Andrei7506238/SubInc/wiki/Use-SubInc-on-Windows)
 
 
 ## How to edit config files?
