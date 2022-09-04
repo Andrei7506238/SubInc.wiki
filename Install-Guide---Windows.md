@@ -1,6 +1,5 @@
 ## Downloading the release archive:
-Download the [release](https://github.com/Andrei7506238/SubInc/releases/latest) for Windows from GitHub. Unarchive it and place the ```SubInc``` folder somewhere it won't bother you (aka you probably don't want to leave it on the desktop). The location ```C:\Program Files (x86)``` might be a good option.
-
+Download the [installer](https://github.com/Andrei7506238/SubInc/releases/latest) for Windows from GitHub.
 
 ## Create an account at OpenSubtitles.com:
 Do not skip over this step (as you will need the username, password and API KEY pretty soon). Create an account at the [OpenSubtitles.com](https://www.opensubtitles.com/en) website and login.  
@@ -9,37 +8,38 @@ Create a **NEW CONSUMER** at [this page](https://www.opensubtitles.com/en/consum
 ![](https://i.imgur.com/KYchjSW.png)
 
 
-## Install Visual Studio Redistributable:
-If this isn't a brand new installation of Windows **you probably have it already** and don't need to install it again.  
-Anyway, if you get weird annoying errors (like ```VCRUNTIME140.dll Is Missing```) you can download it from [here](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) : select x86 (for 32 bit OS) or x64 (for 64 bit OS), download the installer, next, next, next, finish.
+## Execute the downloaded installer
+Open the installer,. If you have ```Visual C++ Redist```, ```Python``` and ```requests python package``` you can uncheck them.
 
+### VERY IMPORTANT : check **ADD PYTHON [...] TO PATH** when installing Python.
+Forgot this step? See how to add it after the installation [here](https://www.educative.io/answers/how-to-add-python-to-path-variable-in-windows).
+After that open command prompt (Win + R and then insert ```cmd``` into the dialog box, press OK). Insert the command ```py -m pip install requests``` into the terminal and press enter to install the request module if it didn't install (forgot to check or failed to install python) 
 
-## Install Python:
-You need Python3 to run the script. I know for sure version ```3.10.6``` but anything newer than version ```3.7``` will probably work fine. Download the last version from [here](https://www.python.org/downloads/).  
-Open the installer, check **ADD PYTHON [...] TO PATH** and select **Install now**, wait a little while until it does it's thing, at the end you can select **Disable path length limit** but it shouldn't matter too much for this app really.
 
 ![](https://i.imgur.com/xWbDIQi.png)
 
 
-## Install ```requests``` Python Module:
-**After** you install Python you will need to install this library.
-You have two options:
-1. Double click the conveniently placed ```easy_install_requests.bat``` from the downloaded folder.
-2. Open Command Prompt (Press Win + R at the same time. A small window will appear. Type ```cmd``` and press enter). Enter the command ```py -m pip install requests``` and press again the enter key.
-
-**Note for geeks**: At this step you can create a virtual environment and install ```requests``` there. This would be the recomended option but I won't do that here. 
-
-
 ## Set the config files:
-In the downloaded folder you have a subfolder named ```config``` with three files: ```auth.json```, ```settings.json``` and ```validCategories.txt```. For now we will look only at the first two. See qBittorent integration page for more information. 
+In the downloaded folder you have a subfolder named ```config``` with two files: ```settings.json``` and ```validCategories.txt```.
 
-#### 1. Edit auth.json:
-Open ```auth.json``` with notepad or any other editor (right click >> open with >> select another app >> notepad).
+#### 1. Create a file called ```auth.json```:
+Open notepad or any other editor and copy-paste the following text:
+```
+{
+	"username": "paste_your_username_here",
+	"password": "paste_your_password_here",
+	"api-key": "paste_your_api_key_here"
+}
+```
+
+
 Replace: 
 - ```paste_your_username_here``` with your opensubtitles.com username
 - ```paste_your_password_here``` with your opensubtitles.com password
 - ```paste_your_api_key_here``` with your API KEY got at the first step (I told you these things will come in handy).
 **Warning** : Do not change anything outside these three double quote blocks otherwise the app will not work
+
+Click FIle >> Save as. As the filename enter ```auth.json```. Save it in the ```config``` folder from where you installed the program.
 
 #### 2. Edit settings.json:
 Open ```settings.json``` with notepad or any other editor.
