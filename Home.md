@@ -6,7 +6,7 @@
 
 
 ## How to edit config files?
-- [Edit config files]()
+- [Edit config files](https://github.com/Andrei7506238/SubInc/wiki/Edit-config-files)
 
 
 ## How to integrate with qBittorent workflow?
