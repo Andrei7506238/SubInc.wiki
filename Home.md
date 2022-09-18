@@ -10,4 +10,4 @@
 
 
 ## How to integrate with qBittorent workflow?
-- [qBittorent integration]()
+- [qBittorent integration](https://github.com/Andrei7506238/SubInc/wiki/Integrate-with-qBittorent)
