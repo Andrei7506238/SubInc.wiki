@@ -19,11 +19,11 @@ After that open command prompt (Win + R and then insert ```cmd``` into the dialo
 ![](https://i.imgur.com/xWbDIQi.png)
 
 
-## Set the config files:
-In the downloaded folder you have a subfolder named ```config``` with two files: ```settings.json``` and ```validCategories.txt```.
+## Set the auth and config files:
+In the installation folder you have a subfolder named ```config``` with three files within: ```auth.json``` , ```settings.json``` and ```validCategories.txt```.
 
-#### 1. Create a file called ```auth.json```:
-Open notepad or any other editor and copy-paste the following text:
+#### 1. Edit ```auth.json```:
+Open the file in notepad or any other text editing software. It should look something like this:
 ```
 {
 	"username": "paste_your_username_here",
@@ -32,21 +32,19 @@ Open notepad or any other editor and copy-paste the following text:
 }
 ```
 
-
-Replace: 
+Now, having the list of opensubtitles.com credentials from the first step, replace: 
 - ```paste_your_username_here``` with your opensubtitles.com username
 - ```paste_your_password_here``` with your opensubtitles.com password
-- ```paste_your_api_key_here``` with your API KEY got at the first step (I told you these things will come in handy).
-**Warning** : Do not change anything outside these three double quote blocks otherwise the app will not work
-
-Click FIle >> Save as. As the filename enter ```auth.json```. Save it in the ```config``` folder from where you installed the program.
+- ```paste_your_api_key_here``` with your API KEY.
+**Warning** : Do not change anything outside these three double quote blocks otherwise the app will (probably) not work
+Save the file.
 
 #### 2. Edit settings.json:
 Open ```settings.json``` with notepad or any other editor.
 Replace ```your_language_codes_here``` with the language code of your prefered subtitle language. Not sure what is the code for your language? You can check it [here](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) - see second column.
 Example: for English replace the placeholder text with "en", for Romanian replace it with "ro". You can separate the languages with comma. For example "ro,en" will match both RO and EN subtitles.
-You can find more info on the ```settings.json``` in the dedicated wiki page for config, and I would recomend to check it out!
+You can find more info regarding these settings files in the dedicated wiki page for config (link in the next section).
 
 ## Done
-You can now use this program. Not sure how? Check [this tutorial]().  
+You can now use this program. Not sure how? Check [this tutorial](https://github.com/Andrei7506238/SubInc/wiki/Use-SubInc-on-Windows).  
 Want more info about the config options? Check out [this page]().
